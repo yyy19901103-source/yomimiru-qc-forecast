@@ -1,0 +1,37 @@
+# YomiMiru QC Forecast - 依存パッケージ
+# Python 3.10+ 推奨
+
+# 音声認識
+openai-whisper>=20231117
+
+# 機械学習・異常検知
+scikit-learn>=1.4.0
+numpy>=1.26.0
+
+# 自然言語処理
+spacy>=3.7.0
+stanza>=1.8.0
+
+# 時系列予測
+neuralprophet>=0.9.0
+torch>=2.1.0
+
+# データ処理
+pandas>=2.0.0
+sqlalchemy>=2.0.0
+
+# 可視化
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# Web UI
+streamlit>=1.32.0
+
+# ユーティリティ
+python-dateutil>=2.8.2
+tqdm>=4.66.0
+
+# NOTE: インストール後に以下を実行してください
+# python -m spacy download ja_core_news_sm
+# python -c "import stanza; stanza.download('ja')"
+# ffmpeg も別途インストールが必要です (whisper の音声デコード用)
